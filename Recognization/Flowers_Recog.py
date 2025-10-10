@@ -8,7 +8,8 @@ import numpy as np
 st.header('CNN Model - Flowers')
 flower_names = ['daisy', 'dandelion', 'rose', 'sunflower', 'tulip']
 
-model = load_model('kinds_Flower.keras')
+# model = load_model('D:/Documents/OpencvApp/AI/Trained_Data/kinds_Flower.keras')
+model = load_model('/home/thanh/ros2_ws/src/thanh_python/thanh_python/AI_Artificial_Intelligence/Trained_Data/kinds_Flower.keras')
 
 def classify_images(image_path):
     input_image = tf.keras.utils.load_img(image_path, target_size=(180,180))

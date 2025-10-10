@@ -36,7 +36,10 @@ model1.set(
     )
 model1.finalize()
 print("Loading model ...")
+
 model1.load_parameters('D:/Documents/AI/Fashion_Mnist_Images/MNIST_fashion.parms')
+# model1.load_parameters('/home/thanh/ros2_ws/src/thanh_python/thanh_python/AI_Artificial_Intelligence/Trained_Data/MNIST_fashion.parms')
+
 print("Model loaded !")
 #####################################################
 def classify_images(image_path):

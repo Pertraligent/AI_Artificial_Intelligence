@@ -9,6 +9,7 @@ st.header('CNN Model - Dogs')
 class_names = ['beagle', 'bulldog', 'dalmatian', 'german-shepherd', 'husky', 'labrador-retriever', 'poodle', 'rottweiler']
 
 model = load_model('D:/Documents/OpencvApp/AI/Trained_Data/kinds_Dogs.keras')
+# model = load_model('/home/thanh/ros2_ws/src/thanh_python/thanh_python/AI_Artificial_Intelligence/Trained_Data/kinds_Dogs.keras')
 
 def classify_images(image_path):
     input_image = tf.keras.utils.load_img(image_path, target_size=(180,180))
